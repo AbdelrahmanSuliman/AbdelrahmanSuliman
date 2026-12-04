@@ -3,7 +3,6 @@
 ## A bit about me:
 
 - I tried and failed more times than I'd like to admit
-- Working on building a Muslim tech community in Calgary
 - I like hackathons :)
 
 ---
